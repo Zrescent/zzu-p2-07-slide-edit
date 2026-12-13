@@ -1,0 +1,9 @@
+# Runtime dependencies for the academic-slide skill (07-slide-edit).
+# Install with: python -m pip install -r requirements.txt
+# python-pptx is mandatory; Pillow and numpy are used for render-level diff and
+# PDF/PNG previews; pymupdf is optional and only used when available for PDF
+# text/pixel inspection.
+python-pptx>=1.0.0
+Pillow>=10.0.0
+numpy>=1.24.0
+pymupdf>=1.23.0 ; python_version >= "3.9"
